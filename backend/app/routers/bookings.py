@@ -238,4 +238,3 @@ def delete_booking(
     db.commit()
     return None
 
-# Made with Bob

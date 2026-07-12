@@ -119,4 +119,3 @@ def get_utilization_stats(
     
     return results
 
-# Made with Bob

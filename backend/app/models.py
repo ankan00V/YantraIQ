@@ -135,4 +135,3 @@ class ResourceBooking(Base):
     user = relationship("User", foreign_keys=[user_id], back_populates="bookings")
     approved_by = relationship("User", foreign_keys=[approved_by_id])
 
-# Made with Bob

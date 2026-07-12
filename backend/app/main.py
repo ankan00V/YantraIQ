@@ -79,4 +79,3 @@ async def startup_event():
     asyncio.create_task(simulate_telemetry_updates())
 
 
-# Made with Bob

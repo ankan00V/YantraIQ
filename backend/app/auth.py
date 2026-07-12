@@ -68,4 +68,3 @@ def require_role(allowed_roles: list[models.UserRole]):
         return current_user
     return role_checker
 
-# Made with Bob

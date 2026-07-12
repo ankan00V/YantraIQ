@@ -164,4 +164,3 @@ async def simulate_telemetry_updates():
             print(f"Error in telemetry simulation: {e}")
             await asyncio.sleep(5)
 
-# Made with Bob

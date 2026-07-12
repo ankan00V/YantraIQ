@@ -104,4 +104,3 @@ class QRCodeGenerator:
         
         return qr_path
 
-# Made with Bob

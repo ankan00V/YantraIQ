@@ -17,4 +17,3 @@ class Settings(BaseSettings):
 def get_settings():
     return Settings()
 
-# Made with Bob

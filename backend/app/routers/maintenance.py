@@ -126,4 +126,3 @@ def delete_maintenance_record(
     db.commit()
     return None
 
-# Made with Bob

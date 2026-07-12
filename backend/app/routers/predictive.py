@@ -125,4 +125,3 @@ def generate_all_qr_codes(
     results = generator.generate_all_qr_codes(db)
     return results
 
-# Made with Bob

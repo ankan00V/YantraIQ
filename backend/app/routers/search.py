@@ -175,4 +175,3 @@ def get_search_suggestions(
         ]
     }
 
-# Made with Bob
