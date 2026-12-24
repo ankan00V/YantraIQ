@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 /// <reference types="next" />
 /// <reference types="next/image-types/global" />
 

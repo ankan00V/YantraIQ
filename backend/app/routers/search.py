@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 """
 Natural language search router
 Simple keyword-based search with intelligent filtering

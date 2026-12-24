@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 import random
 from datetime import datetime, timedelta
 from sqlalchemy.orm import Session
